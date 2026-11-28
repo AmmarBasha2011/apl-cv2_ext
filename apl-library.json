@@ -2,15 +2,12 @@
   "name": "cv2_ext",
   "version": "1.0.0",
   "title": "مكتبة cv2_ext للغة APL",
-  "description": "كلمات عربية للغة APL تلف cv2, cv2.load_config_py3, cv2.misc, cv2.utils.",
+  "description": "كلمات عربية للغة APL تلف cv2.",
   "entry": "cv2_ext_funcs.py",
   "license": "PSF-2.0",
   "python": ">=3.9",
   "requires": [
-    "cv2",
-    "cv2.load_config_py3",
-    "cv2.misc",
-    "cv2.utils"
+    "opencv-python"
   ],
   "keywords": [
     "apl",

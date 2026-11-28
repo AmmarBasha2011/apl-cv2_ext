@@ -1,6 +1,6 @@
 # مكتبة cv2_ext للغة APL
 
-كلمات عربية للغة APL تلف cv2, cv2.load_config_py3, cv2.misc, cv2.utils.
+كلمات عربية للغة APL تلف cv2.
 
 ## التثبيت
 
@@ -16,10 +16,10 @@
 
 ## الاستخدام
 
-المكتبة بتلف حزمة Python اسمها cv2، cv2.load_config_py3، cv2.misc، cv2.utils، فلازم تكون متسطبة:
+المكتبة بتلف حزمة Python اسمها cv2، فلازم تكون متسطبة:
 
 ```
-pip install cv2 cv2.load_config_py3 cv2.misc cv2.utils
+pip install opencv-python
 ```
 
 ## الكلمات اللي بتضيفها
@@ -1481,4 +1481,4 @@ pip install cv2 cv2.load_config_py3 cv2.misc cv2.utils
 
 كود الربط والكلمات العربية هنا ملك APL ومترخّص PSF-2.0، زي APL وبايثون.
 
-المكتبة بتستدعي cv2، cv2.load_config_py3، cv2.misc، cv2.utils، والحقوق هناك لأصحابها وبرخصتهم الأصلية. الملف ده مجرد واجهة عربية حواليها.
+المكتبة بتستدعي cv2، والحقوق هناك لأصحابها وبرخصتهم الأصلية. الملف ده مجرد واجهة عربية حواليها.
